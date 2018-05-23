@@ -1,2 +1,2 @@
 # Special Wearables
-Will be worked on later...
+Nothing yet!
