@@ -23,3 +23,7 @@
 * [Monsters](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Monsters)
 * [Monsters List](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Monsters-List)
 * [Bosses](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Bosses)
+
+**World Generation**
+* [Structures](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Structures)
+* [Dungeons](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Dungeons)
