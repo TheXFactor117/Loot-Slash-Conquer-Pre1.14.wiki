@@ -18,3 +18,8 @@
 * [Special Wearables](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Special-Wearables)
 * [Scrolls](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Scrolls)
 * [Glyphs](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Glyphs)
+
+**Monsters**
+* [Monsters](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Monsters)
+* [Monsters List](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Monsters-List)
+* [Bosses](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Bosses)
