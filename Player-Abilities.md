@@ -1,0 +1,4 @@
+# Player Abilities
+Each class will have their own, unique set of abilities which players can use to perform a wide variety of actions as well as add special bonuses. As the player, you will be able to pick 3 abilities from your class, along with an Ultimate ability. Each class also has three different ability "trees". These trees will primarily focus on a specific action or style.
+
+NOTE: Abilities are currently not implemented within the mod, and will be worked on soon. The different abilities are still being worked on right now, but when they have been finalized, they will be published here. Regardless, if you have ability suggestions, just let me know.
