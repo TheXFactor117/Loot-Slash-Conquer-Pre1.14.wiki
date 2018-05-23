@@ -1,0 +1,25 @@
+# Monster List
+Here is a list of monsters that Loot Slash Conquer adds in. Each monster is given a rarity to determine how often it can be found in the wild. The rarities available for monsters are Common, Uncommon, and Rare. Some monsters might be given the status of Semi-Boss, which essentially means that its stats have been greatly increased and act similar to a named Boss.
+
+NOTE: Monsters are currently not implemented. The monsters listed will be added over time.
+
+### Common
+* Barbarians
+* Ghosts
+* Goblins
+* Mummies
+
+### Uncommon
+* Bandits
+* Banshees
+* Frozen Wights
+
+### Rare
+* Golems
+* Trolls
+* Wraiths
+
+### Semi-Bosses
+* Pharaohs
+* Mini-Golems
+* Wraith Deathlords
