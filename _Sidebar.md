@@ -12,3 +12,9 @@
 * [Rarity](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Rarity)
 * [Weapon Types](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Weapon-Types)
 * [Attributes](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Attributes)
+
+**Loot**
+* [Wearables](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Wearables)
+* [Special Wearables](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Special-Wearables)
+* [Scrolls](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Scrolls)
+* [Glyphs](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Glyphs)
