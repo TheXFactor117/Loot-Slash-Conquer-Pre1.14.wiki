@@ -1,0 +1,2 @@
+# Glyphs
+Glyphs are powerful items in which you can use to add new attributes on to your weapons, armor, and wearables. There will be a glyph for each attribute. The way of adding glyphs is currently unknown - this feature will be developed later.
