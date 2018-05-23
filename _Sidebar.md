@@ -1,4 +1,4 @@
-**Main Info** 
+**Main Info**
 * [Loot Slash Conquer Home](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki)
 
 **Player** 
