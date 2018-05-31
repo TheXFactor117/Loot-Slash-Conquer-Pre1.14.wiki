@@ -1,5 +1,5 @@
 # Goblin
-The Goblin is a ranged, magical monster who shoots all kinds of magic at you. He is pretty weak all around, but will still do some decent damage. He'll always be caring either a wand or staff, using it to attack you. He's fairly quick and is not afraid to run away some if you get to close, making up close combat slightly difficult. He will also drop his magical weapon when he is killed.
+The Goblin is a ranged, magical monster who shoots all kinds of magic at you. He is pretty weak all around, but will still do some decent damage. He'll always be carrying either a wand or staff, using it to attack you. He's fairly quick and is not afraid to run away some if you get to close, making up close combat slightly difficult. He will also drop his magical weapon when he is killed.
 
 ### Stats
 * Base Health: 15
