@@ -5,9 +5,9 @@ NOTE: Monsters are currently not implemented. The monsters listed will be added 
 
 ### Common
 * [Barbarians](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Barbarian)
-* Ghosts
-* Goblins
-* Mummies
+* [Ghosts](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Ghost)
+* [Goblins](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Goblin)
+* [Mummies](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Mummy)
 
 ### Uncommon
 * Bandits
