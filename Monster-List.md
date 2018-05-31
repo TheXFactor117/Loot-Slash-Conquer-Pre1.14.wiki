@@ -10,13 +10,13 @@ NOTE: Monsters are currently not implemented. The monsters listed will be added 
 * [Mummies](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Mummy)
 
 ### Uncommon
-* Bandits
-* Banshees
-* Frozen Wights
+* [Bandits](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Bandit)
+* [Banshees](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Banshee)
+* [Frozen Wight](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Frozen-Wight)
 
 ### Rare
-* Golems
-* Trolls
+* [Golems](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Golem)
+* [Trolls](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Troll)
 * Wraiths
 
 ### Semi-Bosses
