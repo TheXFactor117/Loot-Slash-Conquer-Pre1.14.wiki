@@ -4,7 +4,7 @@ Here is a list of monsters that Loot Slash Conquer adds in. Each monster is give
 NOTE: Monsters are currently not implemented. The monsters listed will be added over time.
 
 ### Common
-* Barbarians
+* [Barbarians](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Barbarian)
 * Ghosts
 * Goblins
 * Mummies
