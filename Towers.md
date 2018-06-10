@@ -1,0 +1,4 @@
+# Towers
+Towers are a more common form of a dungeon, typically holding powerful semi-bosses and decently rare loot. They are randomly generated to have random floors so each tower is entirely different. At the top of each Tower is a treasure room, however, to access it, you must kill the semi-boss found at the top as well as fetch the key from the bottom. After the semi-boss is killed and you've obtained the key, the treasure room will open up. The treasure room will contain pretty rare loot as the reward for defeating the tower.
+
+Note: some parts written above might not work immediately. For testing purposes, there will not be a semi-boss/key, though the treasure room will still be accessible. This will be fixed during the first round of Alpha builds.
