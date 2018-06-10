@@ -27,4 +27,5 @@
 
 **World Generation**
 * [Structures](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Structures)
+* [Towers](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Towers)
 * [Dungeons](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Dungeons)
