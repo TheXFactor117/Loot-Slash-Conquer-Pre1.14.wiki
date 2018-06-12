@@ -1,5 +1,6 @@
 **Main Info**
 * [Loot Slash Conquer Home](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki)
+* [Getting Started](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Getting-Started)
 
 **Player** 
 * [Player Classes](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Player-Classes)
