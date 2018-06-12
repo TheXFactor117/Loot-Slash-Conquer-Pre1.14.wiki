@@ -1,0 +1,6 @@
+# Getting Started
+Loot Slash Conquer is a fairly large mod, but is pretty simple to use and get started with. The goal of the mod is to create a more challenging environment, while adding many different RPG elements. When you first spawn in, you will be prompted with a Gui about [Player Classes](https://github.com/TheXFactor117/Loot-Slash-Conquer/wiki/Player-Classes). After choosing your player's Class, you will want to do your normal Minecraft stuff, like making a base. However, be careful. Some monsters like to dwell in the daylight. It's important you create some form of shelter before nightfall while avoiding the creatures that are out during the day. Another note - you will probably notice the Area Level number on your screen. This is important and signifies the level of loot and monsters spawning around you. As you venture further away from spawn, the level goes up and the monsters get harder. It's advised you stay closer to spawn.
+
+You might have also come across some of our own worldgen, including giant towers and sprawling dungeons. These typically spawn a few levels higher than the current area, and are therefore fairly difficult in comparison to the area. However, these structures have a high chance of spawning quality loot and can be worth the challenge.
+
+More information will be added later. This is just the basics...
