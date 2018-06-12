@@ -8,4 +8,43 @@ The Alpha stage, as mentioned above, will focus on the playability of the mod. W
 
 **Main Priorities**
 * *World Generation*
-  * test
+  * Towers
+    * Add additional Tower rooms.
+    * Fix water/lava flowing out of towers.
+    * Optimize loot/monster spawning.
+    * Add an unbreakable door to the Treasure Rooms.
+    * Convert Towers to unbreakable Dungeon Blocks.
+  * Dungeons
+    * Add Dungeons (details will be fleshed out below/later)
+* *Weapons and Armor*
+  * Loot Generation
+    * Continued optimization of loot generation.
+    * Loot generation balancing.
+  * Specials
+    * Add additional special armors, bows, and wearables.
+    * Buff current Specials.
+  * Randomization
+    * Continued balancing of the randomization algorithm.
+  * Naming System
+    * Re-work naming system.
+* *Monsters*
+  * Add additional monsters and semi-bosses.
+  * Balance existing monsters and AI.
+  * Balance the Corrupted Knight.
+* *Class Abilities*
+  * Add Class Abilities (more details below/later).
+* *Miscellaneous*
+  * Add in a custom particle system.
+  * Check damage calculations.
+  * Re-work armor calculations and deductions.
+  * Balance stats.
+
+These are the main priority goals for the entire Alpha stage. Some other features might be developed and updated in here. At the same time, so features might be pushed back to the Beta. Once the first Alpha is released, different releases such as Alpha 2 and Alpha 3 will be detailed below.
+
+**Alpha 1**
+* Add the Boss dungeon (with loot, custom spawners, etc...).
+* Add boss AI/abilities.
+* Finish Tower algorithm.
+* Fix existing monsters AI and attacks.
+* Add missing assets.
+* Clean-up and document code.
