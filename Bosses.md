@@ -6,7 +6,7 @@ The Corrupted Knight is the first boss you should fight within Loot Slash Conque
 
 The Corrupted Knight will have 3 different stages during the fight. Each stage will get progressively more difficult, as his attack damage and abilities will become stronger. Once the Corrupted Knight reaches 2/3 of his health, he will enter his second stage. The same can be said when he reaches 1/3 of his health, entering the final stage.
 
-**Stage 1**
+**Stage 1**  
 During Stage 1, the Corrupted Knight will primarily try and attack you with his melee weapon, however periodically, he will slam his weapon against the ground, stunning anyone within 15 blocks of him for a significant amount of time. 
 
 **Stage 2**
