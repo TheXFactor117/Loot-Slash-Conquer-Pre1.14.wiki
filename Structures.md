@@ -1,4 +1,6 @@
 # Structures
+NOTE: Structures may get removed from the mod entirely.
+
 Loot Slash Conquer will add several different structures which will spawn in the Overworld, Nether, and The End. These structures are somewhat small, but can contain some pretty good loot and maybe a challenge or two. A list of structures can be found here, separated by dimension.
 
 NOTE: Structures are not currently implemented, but will be soon!
