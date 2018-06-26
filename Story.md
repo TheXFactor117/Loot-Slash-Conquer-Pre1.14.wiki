@@ -1,0 +1,6 @@
+# Story
+Millions of years ago, the Founders created the world - a peaceful utopia of beautiful landscapes and scenery, populated with all sorts of animals and habitants. At least, that is what it seemed like from the outside. Inside the world, there was a noticeable disturbance in the air. One of the Founders stole the Artifacts of each of the Founders - the very substance which created the world in the first place. The Forbidden Founder abandoned the goals and desires of the other Founders, creating a world entirely for himself, declaring him is the Overlord of the entire universe.
+
+In the process, the Forbidden Founder created several different Minions, and gave them each an Artifact, allowing them to manipulate and create their very own worlds.
+
+All hope seemed to be lost, as the Forbidden Founder had all 6 Artifacts in his possession, giving him complete control over the universe. However, you ended up in the world. You found a piece of paper which read "You were created to return peace to the universe - you are our last hope - The Founders". It's up to you to defeat the Forbidden Founder and return all 6 Artifacts to the original Founders.
