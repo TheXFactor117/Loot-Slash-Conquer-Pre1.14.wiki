@@ -22,16 +22,17 @@ Alpha 6 will simply be for fixing bugs and issues and doing the basic tweaking. 
 ## Alpha 7 - Re-vamping Tower Dungeons
 Alpha 7 will primarily focus on re-working Tower Dungeons and making them better. This will work out all the kinks when it comes to LSC dungeons and will make the balancing/tweaking part of underground Dungeons much easier.
 
-* Tower Dungeons
-  * Add more rooms and randomization features.
-  * Convert to use a custom Dungeon Brick.
-  * Use new Loot Chests and add more decoration blocks.
-  * Implement a custom mob spawner.
-  * Add an unbreakable door to Treasure Rooms.
-  * Add bottom floor which spawns a Semi-Boss that contains the key to the Treasure Room.
-* Weapons and Armor
-  * Re-work armor system.
-    * Either work into the Vanilla armor system or scrap it and implement our own armor system.
+- [ ] Tower Dungeons
+  - [ ] Add more rooms and randomization features.
+  - [ ] Convert to use a custom Dungeon Brick.
+  - [ ] Use new Loot Chests and add more decoration blocks.
+    - [x] Add working Loot Chests and other loot decoration blocks.
+  - [ ] Implement a custom mob spawner.
+  - [ ] Add an unbreakable door to Treasure Rooms.
+  - [ ] Add bottom floor which spawns a Semi-Boss that contains the key to the Treasure Room.
+- [ ] Weapons and Armor
+  - [ ] Re-work armor system.
+    - [ ] Either work into the Vanilla armor system or scrap it and implement our own armor system.
 
 ## Alpha 8 - More Content!
 Alpha 8 will step back from worldgen stuff and focus on adding some more content to existing core features, like more monsters, more Special items, and some basic abilities!
